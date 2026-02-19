@@ -59,6 +59,8 @@ Each closure object contains:
 
 ## Dashboard Example
 
+![Bridge card example](chaban-bridge-card.png)
+
 ```yaml
 type: custom:button-card
 entity: sensor.pont_chaban_delmas
