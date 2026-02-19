@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration du Pont Chaban-Delmas",
+        "description": "Configurez l'intervalle de mise a jour pour surveiller les fermetures du pont Chaban-Delmas.",
+        "data": {
+          "update_interval": "Intervalle de mise a jour (secondes)"
+        },
+        "data_description": {
+          "update_interval": "Frequence de mise a jour des donnees (entre {min_interval} et {max_interval} secondes, par defaut: {default_interval})"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter a l'API",
+      "unknown": "Erreur inattendue"
+    },
+    "abort": {
+      "already_configured": "Deja configure",
+      "single_instance_allowed": "Une seule instance est autorisee"
+    }
+  }
+}

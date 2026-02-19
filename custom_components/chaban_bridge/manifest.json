@@ -1,0 +1,13 @@
+{
+  "domain": "chaban_bridge",
+  "name": "Pont Chaban-Delmas",
+  "documentation": "https://github.com/Najius/chaban-bridge-ha",
+  "issue_tracker": "https://github.com/Najius/chaban-bridge-ha/issues",
+  "dependencies": [],
+  "codeowners": ["@Najius"],
+  "requirements": ["aiohttp"],
+  "iot_class": "cloud_polling",
+  "version": "1.0.0",
+  "config_flow": true,
+  "integration_type": "service"
+}
